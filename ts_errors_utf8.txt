@@ -1,0 +1,16 @@
+﻿src/components/Loading/index.tsx(1,26): error TS6133: 'HomeOutlined' is declared but its value is never read.
+src/components/OIDCBounder/index.tsx(11,24): error TS6133: 'hasAuthParams' is declared but its value is never read.
+src/components/OIDCBounder/index.tsx(13,1): error TS6133: 'LoadingPage' is declared but its value is never read.
+src/components/OIDCBounder/index.tsx(18,7): error TS2322: Type '({ children }: { children?: ReactNode; }) => ReactNode' is not assignable to type 'FC<{}>'.
+  Type 'ReactNode' is not assignable to type 'ReactElement<any, any> | null'.
+    Type 'undefined' is not assignable to type 'ReactElement<any, any> | null'.
+src/components/OIDCBounder/index.tsx(22,8): error TS6133: 'isUnauth' is declared but its value is never read.
+src/components/OIDCBounder/index.tsx(23,6): error TS6133: 'timeout' is declared but its value is never read.
+src/components/OIDCBounder/index.tsx(46,8): error TS6133: 'handleLogin' is declared but its value is never read.
+src/components/OneSignalBounder/index.tsx(43,9): error TS6133: 'top' is declared but its value is never read.
+src/components/OneSignalBounder/index.tsx(57,8): error TS6133: 'receiveMessage' is declared but its value is never read.
+src/models/tienich/caidat.ts(68,33): error TS7030: Not all code paths return a value.
+src/pages/QuanLyCauLacBo/components/Form.tsx(4,1): error TS6133: 'UploadFile' is declared but its value is never read.
+src/pages/QuanLyCauLacBo/index.tsx(2,45): error TS6133: 'Switch' is declared but its value is never read.
+src/pages/QuanLyCauLacBo/index.tsx(3,1): error TS6133: 'useEffect' is declared but its value is never read.
+src/pages/QuanLyDonDangKy/components/RejectModal.tsx(7,9): error TS6133: 'data' is declared but its value is never read.

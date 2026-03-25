@@ -1,4 +1,4 @@
-﻿export default [
+export default [
 	{
 		path: '/user',
 		layout: false,
@@ -35,6 +35,30 @@
 		name: 'RandomUser',
 		component: './RandomUser',
 		icon: 'ArrowsAltOutlined',
+	},
+	{
+		path: '/cau-lac-bo',
+		name: 'Quản lý Câu lạc bộ',
+		component: './QuanLyCauLacBo',
+		icon: 'AppstoreOutlined',
+	},
+	{
+		path: '/don-dang-ky',
+		name: 'Quản lý Đơn đăng ký',
+		component: './QuanLyDonDangKy',
+		icon: 'FormOutlined',
+	},
+	{
+		path: '/thanh-vien',
+		name: 'Thành viên Câu lạc bộ',
+		component: './ThanhVienCauLacBo',
+		icon: 'TeamOutlined',
+	},
+	{
+		path: '/bao-cao-thong-ke',
+		name: 'Báo cáo & Thống kê',
+		component: './BaoCaoThongKe',
+		icon: 'BarChartOutlined',
 	},
 
 	// DANH MUC HE THONG
